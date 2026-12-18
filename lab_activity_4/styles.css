@@ -1,0 +1,6 @@
+/* External stylesheet */
+body{font-family:Arial,sans-serif;background:#f1f5f9;padding:20px}
+h1{color:#444}
+.card{border:2px solid #3978b9;padding:16px;margin-top:15px;background:#fff}
+.note{border-left:4px solid #d69b22}
+#special{font-weight:bold}

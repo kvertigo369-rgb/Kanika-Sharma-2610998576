@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practical 5 - Box Model and Units</title>
+<style>
+*{box-sizing:border-box}
+html{font-size:16px}
+body{font-family:Arial;background:#eef2f7;color:#243247;padding:20px}
+h1{text-align:center;color:#245b63}
+.card{background:#fff;border:3px solid #3978b9;padding:1rem;margin:1.5rem auto;max-width:80%}
+.card p{font-size:1em;line-height:1.5}
+.box{background:#fde9c9;border:4px solid #b46b20;padding:20px;margin:25px;width:260px}
+.unit{width:50%;border:2px dashed #b46b20;padding:10px;margin-top:12px}
+.small{font-size:.8rem;background:#e4f2e9;padding:10px}
+.pixel{font-size:18px}
+.em{font-size:1.2em}
+</style>
+</head>
+<body>
+<p><a href="../">&larr; Back to index</a> | Kanika Sharma | 2610998576</p>
+<h1>CSS Box Model</h1>
+<div class="card">
+<h2>Content, Padding, Border and Margin</h2>
+<p>Order from inside to outside: content &rarr; padding &rarr; border &rarr; margin.</p>
+<div class="box">Content area (260px wide, 20px padding, 4px border, 25px margin).</div>
+<div class="unit">This box is 50% of its parent width.</div>
+<p class="small">This text uses rem sizing (0.8rem).</p>
+<p class="pixel">This text is 18px.</p>
+<p class="em">This text uses em sizing (1.2em).</p>
+<p>With <code>box-sizing:border-box</code>, padding and border are included inside the declared width.</p>
+</div>
+</body>
+</html>

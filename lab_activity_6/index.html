@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practical 6 - Responsive Navigation</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f3f6fa}
+nav{display:flex;justify-content:space-between;align-items:center;background:#173b63;color:#fff;padding:16px 5%}
+.logo{font-size:1.3rem;font-weight:bold}
+.links{display:flex;gap:22px}
+nav a{color:#fff;text-decoration:none}
+nav a:hover{text-decoration:underline}
+main{max-width:900px;min-width:280px;margin:30px auto;padding:24px;background:#fff}
+@media(max-width:600px){
+nav{flex-direction:column;align-items:flex-start;gap:12px}
+.links{flex-direction:column;gap:8px}
+main{width:94%;margin:16px auto}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">MySite</div>
+<div class="links">
+<a href="#">Home</a><a href="#">About</a><a href="#">Services</a><a href="#">Contact</a>
+</div>
+</nav>
+<main>
+<p><a href="../">&larr; Back to index</a> | Kanika Sharma | 2610998576</p>
+<h1>Responsive Web Design</h1>
+<p>Resize the browser window. Above 600px the links sit in a row; at 600px or below they stack in a column.</p>
+</main>
+</body>
+</html>

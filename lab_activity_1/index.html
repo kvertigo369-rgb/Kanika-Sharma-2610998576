@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practical 1 - Client and Server</title>
+<style>
+body{font:16px Arial;margin:0;background:#eef3f8;color:#203047}
+header,footer{background:#173b63;color:#fff;text-align:center;padding:16px}
+main{max-width:760px;margin:24px auto;padding:22px;background:#fff}
+.flow{display:flex;justify-content:space-around;align-items:center;gap:10px;flex-wrap:wrap}
+.node{background:#dcecff;border:2px solid #3978b9;padding:18px;border-radius:8px;text-align:center}
+h2{color:#1d5b91}
+code{background:#edf1f5;padding:3px}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #8795a7;padding:8px;text-align:left}th{background:#dce8f5}
+</style>
+</head>
+<body>
+<header><h1>How the Web Works</h1><p>Kanika Sharma | 2610998576</p></header>
+<main>
+<p><a href="../">&larr; Back to index</a></p>
+<h2>Client&ndash;Server Architecture</h2>
+<p>A browser (the client) asks a web server for a resource. The server sends back a response such as HTML, CSS, an image or an error page.</p>
+<div class="flow">
+<div class="node"><b>Client</b><br>Browser</div>
+<strong>&#8644; HTTP &#8644;</strong>
+<div class="node"><b>Server</b><br>Website files</div>
+</div>
+<h2>HTTP Request</h2>
+<p>A request has a method, a URL/path, headers and sometimes a body.</p>
+<p><code>GET /index.html</code> retrieves a page. <code>POST /contact</code> submits data.</p>
+<h2>HTTP Response</h2>
+<p>A response has a status code, headers and a body.</p>
+<table>
+<tr><th>Code</th><th>Meaning</th></tr>
+<tr><td>200</td><td>OK - request succeeded</td></tr>
+<tr><td>301</td><td>Moved permanently (redirect)</td></tr>
+<tr><td>404</td><td>Not Found - client error</td></tr>
+<tr><td>500</td><td>Internal Server Error</td></tr>
+</table>
+<h2>Observe it yourself</h2>
+<ol>
+<li>Open any webpage and press <code>F12</code> or <code>Ctrl+Shift+I</code>.</li>
+<li>Click the <b>Network</b> tab and reload the page.</li>
+<li>Click a request and check its method, status, URL, request headers, response headers and preview.</li>
+</ol>
+</main>
+<footer>HTML and CSS Lab</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practical 7 - CSS Effects and Animation</title>
+<style>
+body{font-family:Arial;text-align:center;background:#f2f5f9;padding:35px}
+h1{color:#173b63}
+h1::after{content:"";display:block;width:75px;height:4px;background:#e19a36;margin:10px auto}
+.card{max-width:420px;margin:25px auto;padding:25px;background:#fff;border:1px solid #cbd5e1;border-radius:10px}
+.card::before{content:"\2605 ";color:#d69b22}
+a.link{color:#245b9b}
+a.link:hover{color:#e19a36}
+button{background:#245b9b;color:#fff;border:0;padding:12px 22px;border-radius:6px;cursor:pointer;transition:transform .25s,background .25s}
+button:hover{background:#173b63;transform:scale(1.06)}
+button:active{transform:scale(.97)}
+.ball{width:45px;height:45px;border-radius:50%;background:#2a9d75;margin:25px auto;animation:float 2s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-18px)}}
+</style>
+</head>
+<body>
+<p><a class="link" href="../">&larr; Back to index</a> | Kanika Sharma | 2610998576</p>
+<h1>CSS Interactive Effects</h1>
+<div class="card">The star before this text is a ::before pseudo-element.</div>
+<p>Hover this <a class="link" href="#">link</a> to see :hover.</p>
+<button>Hover or click me</button>
+<div class="ball"></div>
+<p>The green circle uses @keyframes to move up and down.</p>
+</body>
+</html>

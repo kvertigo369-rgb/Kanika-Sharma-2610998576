@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Demo Store</title>
+<meta name="description" content="Contact Demo Store and view its product price list.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+body{font:15px Arial;background:#f2f5f9;color:#243247;padding:18px}
+main{max-width:760px;margin:auto}
+section{background:#fff;padding:18px;margin-bottom:18px}
+label{display:block;margin-top:10px}
+input,select,textarea{width:100%;padding:8px;margin-top:4px;box-sizing:border-box}
+input[type=radio],input[type=checkbox]{width:auto}
+.choice label{display:inline-block;margin-right:12px}
+button{padding:10px 18px;background:#245b9b;color:#fff;border:0}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{border:1px solid #8795a7;padding:9px;text-align:left}
+th{background:#dce8f5}
+td.num,th.num{text-align:right}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../">&larr; Back to index</a> &nbsp;|&nbsp; Kanika Sharma | 2610998576</p>
+<section>
+<h1>Contact Us</h1>
+<form action="#" method="post">
+<label for="name">Full name</label><input id="name" name="name" required>
+<label for="email">Email</label><input id="email" name="email" type="email" required>
+<p>Preferred contact method:</p>
+<div class="choice">
+<label><input type="radio" name="contact" value="email"> Email</label>
+<label><input type="radio" name="contact" value="phone"> Phone</label>
+</div>
+<p>Interests:</p>
+<div class="choice">
+<label><input type="checkbox" name="interest" value="offers"> Offers</label>
+<label><input type="checkbox" name="interest" value="news"> News</label>
+</div>
+<label for="topic">Topic</label>
+<select id="topic" name="topic"><option>General enquiry</option><option>Support</option><option>Feedback</option></select>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="3"></textarea>
+<br><br><button type="submit">Send</button>
+</form>
+</section>
+<section>
+<h2>Products</h2>
+<table>
+<caption>Product Price List</caption>
+<thead><tr><th>Product</th><th>Category</th><th class="num">Price</th></tr></thead>
+<tbody>
+<tr><td>Notebook</td><td>Stationery</td><td class="num">&#8377;80</td></tr>
+<tr><td>Backpack</td><td>Accessories</td><td class="num">&#8377;650</td></tr>
+<tr><td>Water Bottle</td><td>Accessories</td><td class="num">&#8377;250</td></tr>
+</tbody>
+</table>
+</section>
+</main>
+</body>
+</html>

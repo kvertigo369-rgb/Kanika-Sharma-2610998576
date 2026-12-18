@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practical 4 - CSS Selectors and Cascade</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Internal stylesheet */
+p{color:#245b9b}
+.note{background:#fff2cc;padding:10px}
+#main-title{color:#173b63}
+</style>
+</head>
+<body>
+<p><a href="../">&larr; Back to index</a> | Kanika Sharma | 2610998576</p>
+<h1 id="main-title">CSS Styling Demo</h1>
+<p>This paragraph uses the element selector (internal CSS).</p>
+<p class="note">This paragraph uses a class selector (internal + external CSS).</p>
+<p id="special" style="color:#a12626">This paragraph uses an ID selector (external), and inline style wins for colour.</p>
+<div class="card">
+<h2>External CSS Card</h2>
+<p>Its border and spacing come from styles.css.</p>
+</div>
+<p><b>Specificity:</b> inline &gt; ID &gt; class &gt; element. With equal specificity, the later rule wins. Here #main-title (internal) beats h1 (external), so the heading is dark blue, not grey.</p>
+</body>
+</html>
